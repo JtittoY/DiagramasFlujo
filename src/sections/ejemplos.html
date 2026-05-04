@@ -1,0 +1,916 @@
+<section id="ejemplos" class="py-20 px-4 bg-white/50 dark:bg-black/20">
+    <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl md:text-5xl font-bold mb-4 text-edu-primary dark:text-white tracking-tight">
+                Ejemplos Prácticos
+            </h2>
+            <div class="w-24 h-1.5 bg-edu-highlight mx-auto mb-6 rounded-full"></div>
+            <p class="text-gray-600 dark:text-gray-400 text-lg max-w-3xl mx-auto">
+                Aprende mediante simuladores interactivos paso a paso
+            </p>
+        </div>
+
+        <div class="flex flex-wrap justify-center gap-3 mb-12">
+            <button
+                class="pestana px-6 py-3 rounded-lg font-semibold transition-all bg-edu-accent text-white shadow-md hover:bg-sky-700"
+                data-ejemplo="area-circulo">
+                <span class="flex items-center gap-2">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" r="10" stroke-width="2" />
+                    </svg>
+                    Área del Círculo
+                </span>
+            </button>
+            <button
+                class="pestana px-6 py-3 rounded-lg font-medium transition-all bg-edu-paper dark:bg-edu-dark-surface text-edu-secondary dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 border border-gray-200 dark:border-white/5 shadow-sm"
+                data-ejemplo="par-impar">
+                <span class="flex items-center gap-2">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
+                    </svg>
+                    Par o Impar
+                </span>
+            </button>
+            <button
+                class="pestana px-6 py-3 rounded-xl font-semibold transition-all bg-white dark:bg-gray-800 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 border border-gray-200 dark:border-gray-700 shadow-md"
+                data-ejemplo="suma-1-100">
+                <span class="flex items-center gap-2">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4" />
+                    </svg>
+                    Suma 1-100
+                </span>
+            </button>
+            <button
+                class="pestana px-6 py-3 rounded-xl font-semibold transition-all bg-white dark:bg-gray-800 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 border border-gray-200 dark:border-gray-700 shadow-md"
+                data-ejemplo="mayor-3">
+                <span class="flex items-center gap-2">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M7 12l3-3 3 3 4-4M8 21l4-4 4 4M3 4h18M4 4h16v12a1 1 0 01-1 1H5a1 1 0 01-1-1V4z" />
+                    </svg>
+                    Mayor de 3
+                </span>
+            </button>
+            <button
+                class="pestana px-6 py-3 rounded-xl font-semibold transition-all bg-white dark:bg-gray-800 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 border border-gray-200 dark:border-gray-700 shadow-md"
+                data-ejemplo="tabla-multiplicar">
+                <span class="flex items-center gap-2">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                    Tabla de Multiplicar
+                </span>
+            </button>
+        </div>
+
+        <div class="contenido-pestana activo" id="area-circulo">
+            <div class="grid lg:grid-cols-2 gap-8">
+                <div
+                    class="bg-edu-paper dark:bg-edu-dark-surface p-8 rounded-xl shadow-edu border border-gray-200/60 dark:border-white/5">
+                    <div class="mb-6">
+                        <h3 class="text-3xl font-bold text-edu-primary dark:text-white mb-2 tracking-tight">
+                            Cálculo del
+                            Área de
+                            un Círculo</h3>
+                        <p class="text-gray-600 dark:text-gray-400">Estructura secuencial básica</p>
+                        <div class="mt-4 bg-edu-bg dark:bg-gray-800/50 p-4 rounded-lg border-l-4 border-edu-accent">
+                            <p class="text-sm font-semibold text-indigo-700 dark:text-indigo-300 mb-2">Fórmula:
+                            </p>
+                            <p class="text-lg font-mono text-indigo-900 dark:text-indigo-100">área = π × radio²
+                            </p>
+                        </div>
+                    </div>
+
+                    <div
+                        class="bg-edu-bg/50 dark:bg-gray-900/50 p-6 rounded-xl border border-gray-100 dark:border-gray-800">
+                        <h4 class="font-semibold text-gray-700 dark:text-gray-300 mb-4 text-center">Diagrama de
+                            Flujo</h4>
+                        <svg viewBox="0 0 300 400" class="w-full max-w-xs mx-auto">
+                            <ellipse cx="150" cy="30" rx="50" ry="20"
+                                class="paso-diagrama fill-indigo-100 dark:fill-indigo-900 stroke-indigo-600 dark:stroke-indigo-400 stroke-2"
+                                data-paso="1" />
+                            <text x="150" y="36" class="fill-indigo-700 dark:fill-indigo-300 text-sm font-semibold"
+                                text-anchor="middle">Inicio</text>
+
+                            <line x1="150" y1="50" x2="150" y2="75"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="2" />
+
+                            <path d="M100 115 L200 115 L210 75 L110 75 Z"
+                                class="paso-diagrama fill-blue-100 dark:fill-blue-900 stroke-blue-600 dark:stroke-blue-400 stroke-2"
+                                data-paso="3" />
+                            <text x="150" y="99" class="fill-blue-700 dark:fill-blue-300 text-xs font-semibold"
+                                text-anchor="middle">radio</text>
+
+                            <line x1="150" y1="115" x2="150" y2="140"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="4" />
+
+                            <rect x="60" y="140" width="180" height="50" rx="2"
+                                class="paso-diagrama fill-purple-100 dark:fill-purple-900 stroke-purple-600 dark:stroke-purple-400 stroke-2"
+                                data-paso="5" />
+                            <text x="150" y="170" class="fill-purple-700 dark:fill-purple-300 text-xs"
+                                text-anchor="middle">area = 3.1416 * radio * radio</text>
+
+                            <line x1="150" y1="190" x2="150" y2="215"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="6" />
+
+                            <path d="M100 215 L200 215 L200 255 C175 230 125 280 100 255 Z"
+                                class="paso-diagrama fill-teal-100 dark:fill-teal-900 stroke-teal-600 dark:stroke-teal-400 stroke-2"
+                                data-paso="7" />
+                            <text x="150" y="240" class="fill-teal-700 dark:fill-teal-300 text-xs font-semibold"
+                                text-anchor="middle">area</text>
+
+                            <line x1="150" y1="255" x2="150" y2="280"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="8" />
+
+                            <ellipse cx="150" cy="300" rx="50" ry="20"
+                                class="paso-diagrama fill-indigo-100 dark:fill-indigo-900 stroke-indigo-600 dark:stroke-indigo-400 stroke-2"
+                                data-paso="9" />
+                            <text x="150" y="306" class="fill-indigo-700 dark:fill-indigo-300 text-sm font-semibold"
+                                text-anchor="middle">Fin</text>
+                        </svg>
+                    </div>
+                </div>
+
+                <div
+                    class="bg-edu-paper dark:bg-edu-dark-surface p-8 rounded-xl shadow-edu border border-gray-200/60 dark:border-white/5">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div
+                            class="w-12 h-12 bg-purple-100 dark:bg-purple-900 rounded-xl flex items-center justify-center">
+                            <svg class="w-6 h-6 text-purple-600 dark:text-purple-400" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                        </div>
+                        <h4 class="text-2xl font-bold text-gray-800 dark:text-white">Simulador Interactivo</h4>
+                    </div>
+
+                    <div class="space-y-6">
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-2">
+                                Radio del círculo (cm):
+                            </label>
+                            <input type="number" id="input-radio" value="5" min="0.1" step="0.1"
+                                class="w-full p-3 rounded-lg border border-gray-300 dark:border-gray-600 dark:bg-gray-900 focus:border-edu-accent focus:ring-2 focus:ring-edu-accent/20 outline-none transition text-lg">
+                        </div>
+
+                        <div class="flex gap-3">
+                            <button id="ejecutar-area"
+                                class="flex-1 py-3 px-6 bg-edu-highlight text-white font-semibold rounded-lg hover:bg-orange-600 shadow-sm hover:shadow-md transition-all duration-300 flex items-center justify-center gap-2">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                    <path
+                                        d="M6.3 2.841A1.5 1.5 0 004 4.11V15.89a1.5 1.5 0 002.3 1.269l9.344-5.89a1.5 1.5 0 000-2.538L6.3 2.84z" />
+                                </svg>
+                                Ejecutar
+                            </button>
+                            <button id="reiniciar-area"
+                                class="px-6 py-3 bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 font-semibold rounded-lg hover:bg-gray-200 dark:hover:bg-gray-600 transition-all duration-300 flex items-center justify-center">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+                                </svg>
+                            </button>
+                        </div>
+
+                        <div class="bg-slate-800 text-emerald-300 p-5 rounded-lg font-mono text-sm min-h-[180px] max-h-[300px] overflow-y-auto shadow-inner border border-slate-700"
+                            id="salida-area">
+                            <p class="text-gray-500">→ Presiona "Ejecutar" para comenzar la simulación</p>
+                        </div>
+
+                        <div
+                            class="bg-blue-50 dark:bg-blue-950 p-4 rounded-xl border border-blue-200 dark:border-blue-800">
+                            <h5 class="font-semibold text-blue-700 dark:text-blue-300 mb-2 flex items-center gap-2">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                </svg>
+                                Información
+                            </h5>
+                            <p class="text-sm text-blue-600 dark:text-blue-400">
+                                Este algoritmo demuestra una estructura secuencial simple: entrada → proceso →
+                                salida.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="contenido-pestana hidden" id="par-impar">
+            <div class="grid lg:grid-cols-2 gap-8">
+                <div
+                    class="bg-edu-paper dark:bg-edu-dark-surface p-8 rounded-xl shadow-edu border border-gray-200/60 dark:border-white/5">
+                    <div class="mb-6">
+                        <h3 class="text-3xl font-bold text-edu-primary dark:text-white mb-2 tracking-tight">
+                            Determinar Par
+                            o
+                            Impar</h3>
+                        <p class="text-gray-600 dark:text-gray-400">Estructura condicional IF-ELSE</p>
+                        <div class="mt-4 bg-edu-bg dark:bg-gray-800/50 p-4 rounded-lg border-l-4 border-pink-500">
+                            <p class="text-sm font-semibold text-pink-700 dark:text-pink-300 mb-2">Lógica:</p>
+                            <p class="text-lg font-mono text-pink-900 dark:text-pink-100">num % 2 == 0 → Par</p>
+                            <p class="text-lg font-mono text-pink-900 dark:text-pink-100">num % 2 != 0 → Impar
+                            </p>
+                        </div>
+                    </div>
+
+                    <div
+                        class="bg-edu-bg/50 dark:bg-gray-900/50 p-6 rounded-xl shadow-inner border border-gray-100 dark:border-gray-800">
+
+                        <h4 class="font-semibold text-gray-700 dark:text-gray-300 mb-4 text-center">
+                            Diagrama de Flujo
+                        </h4>
+
+                        <svg viewBox="0 0 340 320" class="w-full max-w-md mx-auto">
+                            <ellipse cx="170" cy="25" rx="55" ry="20"
+                                class="paso-diagrama fill-indigo-100 dark:fill-indigo-900 stroke-indigo-600 dark:stroke-indigo-400 stroke-2"
+                                data-paso="1" />
+                            <text x="170" y="31" class="fill-indigo-700 dark:fill-indigo-300 text-sm font-semibold"
+                                text-anchor="middle">
+                                Inicio
+                            </text>
+
+                            <line x1="170" y1="45" x2="170" y2="60"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="2" />
+
+                            <path d="M130 95 L220 95 L230 60 L140 60 Z"
+                                class="paso-diagrama fill-blue-100 dark:fill-blue-900 stroke-blue-600 dark:stroke-blue-400 stroke-2"
+                                data-paso="3" />
+                            <text x="180" y="82" class="fill-blue-700 dark:fill-blue-300 text-xs font-semibold"
+                                text-anchor="middle">
+                                num
+                            </text>
+
+                            <line x1="170" y1="95" x2="170" y2="115"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="4" />
+
+                            <path d="M170 115 L225 155 L170 195 L115 155 Z"
+                                class="paso-diagrama fill-pink-100 dark:fill-pink-900 stroke-pink-600 dark:stroke-pink-400 stroke-2"
+                                data-paso="5" />
+                            <text x="170" y="160" class="fill-pink-700 dark:fill-pink-300 text-xs font-semibold"
+                                text-anchor="middle">
+                                num % 2 = 0
+                            </text>
+
+                            <line x1="225" y1="155" x2="295" y2="155"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="6-par" />
+                            <line x1="295" y1="155" x2="295" y2="200"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="6-par" />
+                            <text x="245" y="148" class="fill-green-600 dark:fill-green-400 text-xs font-bold">
+                                V
+                            </text>
+
+                            <path d="M270 170 L320 170 L320 200 C305 185 285 215 270 200 Z"
+                                class="paso-diagrama fill-teal-100 dark:fill-teal-900 stroke-teal-600 dark:stroke-teal-400 stroke-2"
+                                data-paso="7-par" />
+                            <text x="295" y="190" class="fill-teal-700 dark:fill-teal-300 text-xs font-semibold"
+                                text-anchor="middle">
+                                "PAR"
+                            </text>
+
+                            <line x1="115" y1="155" x2="45" y2="155"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2"
+                                data-paso="6-impar" />
+                            <line x1="45" y1="155" x2="45" y2="200"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2"
+                                data-paso="6-impar" />
+                            <text x="90" y="148" class="fill-red-600 dark:fill-red-400 text-xs font-bold">
+                                F
+                            </text>
+
+                            <path d="M20 170 L70 170 L70 200 C55 185 35 215 20 200 Z"
+                                class="paso-diagrama fill-teal-100 dark:fill-teal-900 stroke-teal-600 dark:stroke-teal-400 stroke-2"
+                                data-paso="7-impar" />
+                            <text x="45" y="190" class="fill-teal-700 dark:fill-teal-300 text-xs font-semibold"
+                                text-anchor="middle">
+                                "IMPAR"
+                            </text>
+
+                            <line x1="295" y1="200" x2="295" y2="220"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="8" />
+                            <line x1="45" y1="200" x2="45" y2="220"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="8" />
+                            <line x1="45" y1="220" x2="295" y2="220"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="8" />
+                            <line x1="170" y1="220" x2="170" y2="245"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="8" />
+
+                            <ellipse cx="170" cy="265" rx="55" ry="20"
+                                class="paso-diagrama fill-indigo-100 dark:fill-indigo-900 stroke-indigo-600 dark:stroke-indigo-400 stroke-2"
+                                data-paso="9" />
+                            <text x="170" y="271" class="fill-indigo-700 dark:fill-indigo-300 text-sm font-semibold"
+                                text-anchor="middle">
+                                Fin
+                            </text>
+                        </svg>
+                    </div>
+                </div>
+
+                <div
+                    class="bg-edu-paper dark:bg-edu-dark-surface p-8 rounded-xl shadow-edu border border-gray-200/60 dark:border-white/5">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div
+                            class="w-12 h-12 bg-purple-100 dark:bg-purple-900 rounded-xl flex items-center justify-center">
+                            <svg class="w-6 h-6 text-purple-600 dark:text-purple-400" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                        </div>
+                        <h4 class="text-2xl font-bold text-gray-800 dark:text-white">Simulador Interactivo</h4>
+                    </div>
+
+                    <div class="space-y-6">
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-2">
+                                Ingrese un número entero:
+                            </label>
+                            <input type="number" id="input-numero" value="7" step="1"
+                                class="w-full p-3 rounded-lg border border-gray-300 dark:border-gray-600 dark:bg-gray-900 focus:border-edu-accent focus:ring-2 focus:ring-edu-accent/20 outline-none transition text-lg">
+                        </div>
+
+                        <button id="ejecutar-par-impar"
+                            class="w-full py-3 px-6 bg-pink-600 text-white font-semibold rounded-lg hover:bg-pink-700 shadow-sm hover:shadow-md transition-all duration-300 flex items-center justify-center gap-2">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                <path
+                                    d="M6.3 2.841A1.5 1.5 0 004 4.11V15.89a1.5 1.5 0 002.3 1.269l9.344-5.89a1.5 1.5 0 000-2.538L6.3 2.84z" />
+                            </svg>
+                            Verificar Número
+                        </button>
+
+                        <div class="bg-slate-800 text-emerald-300 p-5 rounded-lg font-mono text-sm min-h-[150px] shadow-inner border border-slate-700"
+                            id="salida-par-impar">
+                            <p class="text-gray-500">→ Ingrese un número y presione "Verificar"</p>
+                        </div>
+
+                        <div
+                            class="bg-pink-50 dark:bg-pink-950 p-4 rounded-xl border border-pink-200 dark:border-pink-800">
+                            <h5 class="font-semibold text-pink-700 dark:text-pink-300 mb-2 flex items-center gap-2">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                </svg>
+                                Información
+                            </h5>
+                            <p class="text-sm text-pink-600 dark:text-pink-400">
+                                El operador módulo (%) no divide: mide el residuo. Si divides 8 entre 2, el residuo es 0
+                                → par. Si divides 7 entre 2, el residuo es 1 → impar. Es uno de los operadores más
+                                usados en programación real.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="contenido-pestana hidden" id="suma-1-100">
+            <div class="grid lg:grid-cols-2 gap-8">
+                <div
+                    class="bg-edu-paper dark:bg-edu-dark-surface p-8 rounded-xl shadow-edu border border-gray-200/60 dark:border-white/5">
+                    <div class="mb-6">
+                        <h3 class="text-3xl font-bold text-edu-primary dark:text-white mb-2 tracking-tight">Suma
+                            de 1 al
+                            100
+                        </h3>
+                        <p class="text-gray-600 dark:text-gray-400">Estructura iterativa FOR</p>
+                        <div class="mt-4 bg-edu-bg dark:bg-gray-800/50 p-4 rounded-lg border-l-4 border-cyan-500">
+                            <p class="text-sm font-semibold text-cyan-700 dark:text-cyan-300 mb-2">Algoritmo:
+                            </p>
+                            <p class="text-sm font-mono text-cyan-900 dark:text-cyan-100">suma = 0</p>
+                            <p class="text-sm font-mono text-cyan-900 dark:text-cyan-100">para i = 1 hasta 100
+                            </p>
+                            <p class="text-sm font-mono text-cyan-900 dark:text-cyan-100 ml-4">suma = suma + i
+                            </p>
+                        </div>
+                    </div>
+
+                    <div
+                        class="bg-edu-bg/50 dark:bg-gray-900/50 p-6 rounded-xl border border-gray-100 dark:border-gray-800">
+                        <h4 class="font-semibold text-gray-700 dark:text-gray-300 mb-4 text-center">Diagrama de
+                            Flujo</h4>
+                        <svg viewBox="0 0 320 380" class="w-full max-w-sm mx-auto">
+                            <ellipse cx="160" cy="25" rx="50" ry="18"
+                                class="paso-diagrama fill-indigo-100 dark:fill-indigo-900 stroke-indigo-600 dark:stroke-indigo-400 stroke-2"
+                                data-paso="1" />
+                            <text x="160" y="31" class="fill-indigo-700 dark:fill-indigo-300 text-sm font-semibold"
+                                text-anchor="middle">Inicio</text>
+
+                            <line x1="160" y1="43" x2="160" y2="65"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="2" />
+
+                            <rect x="120" y="65" width="80" height="30" rx="2"
+                                class="paso-diagrama fill-purple-100 dark:fill-purple-900 stroke-purple-600 dark:stroke-purple-400 stroke-2"
+                                data-paso="3" />
+                            <text x="160" y="83" class="fill-purple-700 dark:fill-purple-300 text-xs font-semibold"
+                                text-anchor="middle">suma = 0</text>
+
+                            <line x1="160" y1="95" x2="160" y2="115"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="4" />
+
+                            <path d="M80 115 L240 115 L260 145 L240 175 L80 175 L60 145 Z"
+                                class="paso-diagrama fill-cyan-100 dark:fill-cyan-900 stroke-cyan-600 dark:stroke-cyan-400 stroke-2"
+                                data-paso="5" />
+                            <text x="160" y="150" class="fill-cyan-700 dark:fill-cyan-300 text-xs font-semibold"
+                                text-anchor="middle">i = 1; i &lt;= 100; i=i + 1</text>
+
+                            <text x="50" y="138" class="fill-red-600 dark:fill-red-400 text-xs font-bold">F</text>
+
+                            <line x1="160" y1="175" x2="160" y2="195"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="6" />
+                            <text x="165" y="189" class="fill-green-600 dark:fill-green-400 text-xs font-bold">V</text>
+
+                            <rect x="105" y="195" width="110" height="30" rx="2"
+                                class="paso-diagrama fill-purple-100 dark:fill-purple-900 stroke-purple-600 dark:stroke-purple-400 stroke-2"
+                                data-paso="7" />
+                            <text x="160" y="213" class="fill-purple-700 dark:fill-purple-300 text-xs font-semibold"
+                                text-anchor="middle">suma = suma + i</text>
+
+                            <line x1="160" y1="225" x2="160" y2="255"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="8" />
+                            <line x1="160" y1="240" x2="40" y2="240"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="8" />
+                            <line x1="40" y1="240" x2="40" y2="145"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="8" />
+                            <line x1="40" y1="145" x2="60" y2="145"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="8" />
+
+                            <path d="M110 250 L200 250 L200 280 C175 260 125 300 110 280 Z"
+                                class="paso-diagrama fill-teal-100 dark:fill-teal-900 stroke-teal-600 dark:stroke-teal-400 stroke-2"
+                                data-paso="9" />
+                            <text x="160" y="265" class="fill-teal-700 dark:fill-teal-300 text-xs font-semibold"
+                                text-anchor="middle">suma</text>
+
+                            <line x1="160" y1="280" x2="160" y2="310"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="10" />
+
+                            <ellipse cx="160" cy="330" rx="50" ry="18"
+                                class="paso-diagrama fill-indigo-100 dark:fill-indigo-900 stroke-indigo-600 dark:stroke-indigo-400 stroke-2"
+                                data-paso="11" />
+                            <text x="160" y="336" class="fill-indigo-700 dark:fill-indigo-300 text-sm font-semibold"
+                                text-anchor="middle">Fin</text>
+                        </svg>
+                    </div>
+                </div>
+
+                <div
+                    class="bg-edu-paper dark:bg-edu-dark-surface p-8 rounded-xl shadow-edu border border-gray-200/60 dark:border-white/5">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div
+                            class="w-12 h-12 bg-purple-100 dark:bg-purple-900 rounded-xl flex items-center justify-center">
+                            <svg class="w-6 h-6 text-purple-600 dark:text-purple-400" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                        </div>
+                        <h4 class="text-2xl font-bold text-gray-800 dark:text-white">Simulador Interactivo</h4>
+                    </div>
+
+                    <div class="space-y-6">
+                        <button id="ejecutar-suma"
+                            class="w-full py-3 px-6 bg-pink-600 text-white font-semibold rounded-lg hover:bg-pink-700 shadow-sm hover:shadow-md transition-all duration-300 flex items-center justify-center gap-2">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                <path
+                                    d="M6.3 2.841A1.5 1.5 0 004 4.11V15.89a1.5 1.5 0 002.3 1.269l9.344-5.89a1.5 1.5 0 000-2.538L6.3 2.84z" />
+                            </svg>
+                            Calcular Suma del 1 al 100
+                        </button>
+
+                        <div class="bg-gray-900 text-green-400 p-5 rounded-xl font-mono text-sm min-h-[200px] max-h-[300px] overflow-y-auto shadow-inner"
+                            id="salida-suma">
+                            <p class="text-gray-500">→ Presione "Calcular" para ejecutar el algoritmo</p>
+                        </div>
+
+                        <div id="progreso-suma" class="text-center">
+                            <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-3 mb-2 hidden"
+                                id="barra-progreso-container">
+                                <div class="bg-gradient-to-r from-indigo-600 to-purple-600 h-3 rounded-full transition-all duration-300"
+                                    id="barra-progreso" style="width: 0%"></div>
+                            </div>
+                            <p class="text-sm text-gray-500 dark:text-gray-400" id="texto-progreso"></p>
+                        </div>
+
+                        <div
+                            class="bg-cyan-50 dark:bg-cyan-950 p-4 rounded-xl border border-cyan-200 dark:border-cyan-800">
+                            <h5 class="font-semibold text-cyan-700 dark:text-cyan-300 mb-2 flex items-center gap-2">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                </svg>
+                                Información
+                            </h5>
+                            <p class="text-sm text-cyan-600 dark:text-cyan-400 mb-2">
+                                El bucle FOR es ideal cuando conocemos el número exacto de iteraciones.
+                            </p>
+                            <p class="text-xs text-cyan-500 dark:text-cyan-500 font-mono">
+                                Este problema fue resuelto mentalmente por el matemático Carl Friedrich Gauss a los 10
+                                años, usando la fórmula n(n+1)/2. El bucle FOR hace exactamente lo mismo, solo que de
+                                forma mecánica. Resultado: 5050.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="contenido-pestana hidden" id="mayor-3">
+            <div class="grid lg:grid-cols-2 gap-8">
+                <div
+                    class="bg-edu-paper dark:bg-edu-dark-surface p-8 rounded-xl shadow-edu border border-gray-200/60 dark:border-white/5">
+                    <div class="mb-6">
+                        <h3 class="text-3xl font-bold text-edu-primary dark:text-white mb-2 tracking-tight">
+                            Mayor de 3
+                            Números
+                        </h3>
+                        <p class="text-gray-600 dark:text-gray-400">Decisiones anidadas (IF-ELSE anidados)</p>
+                        <div class="mt-4 bg-edu-bg dark:bg-gray-800/50 p-4 rounded-lg border-l-4 border-orange-500">
+                            <p class="text-sm font-semibold text-orange-700 dark:text-orange-300 mb-2">Lógica:
+                            </p>
+                            <p class="text-xs font-mono text-orange-900 dark:text-orange-100">Si A > B y A > C →
+                                Mayor es A</p>
+                            <p class="text-xs font-mono text-orange-900 dark:text-orange-100">Sino, si B > C →
+                                Mayor
+                                es B</p>
+                            <p class="text-xs font-mono text-orange-900 dark:text-orange-100">Sino → Mayor es C
+                            </p>
+                        </div>
+                    </div>
+
+                    <div
+                        class="bg-edu-bg/50 dark:bg-gray-900/50 p-6 rounded-xl border border-gray-100 dark:border-gray-800">
+
+                        <h4 class="font-semibold text-gray-700 dark:text-gray-300 mb-4 text-center">
+                            Diagrama de Flujo
+                        </h4>
+
+                        <svg viewBox="0 0 360 540" class="w-full max-w-md mx-auto">
+
+                            <ellipse cx="180" cy="30" rx="60" ry="20"
+                                class="paso-diagrama fill-indigo-100 dark:fill-indigo-900 stroke-indigo-600 dark:stroke-indigo-400 stroke-2"
+                                data-paso="1" />
+                            <text x="180" y="36" class="fill-indigo-700 dark:fill-indigo-300 text-sm font-semibold"
+                                text-anchor="middle">
+                                Inicio
+                            </text>
+
+                            <line x1="180" y1="50" x2="180" y2="70"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="2" />
+
+                            <path d="M110 110 L230 110 L245 70 L125 70 Z"
+                                class="paso-diagrama fill-blue-100 dark:fill-blue-900 stroke-blue-600 dark:stroke-blue-400 stroke-2"
+                                data-paso="3" />
+                            <text x="180" y="95" class="fill-blue-700 dark:fill-blue-300 text-xs font-semibold"
+                                text-anchor="middle">
+                                A, B, C
+                            </text>
+
+                            <line x1="180" y1="110" x2="180" y2="135"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="4" />
+
+                            <path d="M180 135 L240 180 L180 225 L120 180 Z"
+                                class="paso-diagrama fill-pink-100 dark:fill-pink-900 stroke-pink-600 dark:stroke-pink-400 stroke-2"
+                                data-paso="5" />
+                            <text x="180" y="183" class="fill-pink-700 dark:fill-pink-300 text-[10px] font-semibold"
+                                text-anchor="middle">
+                                A >= B Y A >= C
+                            </text>
+
+                            <line x1="240" y1="180" x2="300" y2="180"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="6-a" />
+                            <line x1="300" y1="200" x2="300" y2="180"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="6-a" />
+                            <text x="265" y="170" class="fill-green-600 dark:fill-green-400 text-xs font-bold">
+                                V
+                            </text>
+
+                            <rect x="265" y="200" width="70" height="40" rx="4"
+                                class="paso-diagrama fill-purple-100 dark:fill-purple-900 stroke-purple-600 dark:stroke-purple-400 stroke-2"
+                                data-paso="7-a" />
+                            <text x="300" y="224" class="fill-purple-700 dark:fill-purple-300 text-[10px] font-semibold"
+                                text-anchor="middle">
+                                mayor = A
+                            </text>
+
+                            <line x1="300" y1="240" x2="300" y2="410"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="8-a" />
+
+                            <line x1="110" y1="180" x2="110" y2="255"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="6-bc" />
+                            <line x1="110" y1="180" x2="120" y2="180"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="6-bc" />
+                            <text x="115" y="170" class="fill-red-600 dark:fill-red-400 text-xs font-bold">
+                                F
+                            </text>
+
+                            <path d="M110 255 L170 300 L110 345 L50 300 Z"
+                                class="paso-diagrama fill-pink-100 dark:fill-pink-900 stroke-pink-600 dark:stroke-pink-400 stroke-2"
+                                data-paso="7-bc" />
+                            <text x="110" y="305" class="fill-pink-700 dark:fill-pink-300 text-xs font-semibold"
+                                text-anchor="middle">
+                                B >= C
+                            </text>
+
+                            <line x1="170" y1="300" x2="190" y2="300"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="8-b" />
+                            <line x1="190" y1="300" x2="190" y2="330"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="8-b" />
+                            <text x="175" y="295" class="fill-green-600 dark:fill-green-400 text-xs font-bold">
+                                V
+                            </text>
+
+                            <rect x="150" y="330" width="70" height="40" rx="4"
+                                class="paso-diagrama fill-purple-100 dark:fill-purple-900 stroke-purple-600 dark:stroke-purple-400 stroke-2"
+                                data-paso="9-b" />
+                            <text x="185" y="354" class="fill-purple-700 dark:fill-purple-300 text-[10px] font-semibold"
+                                text-anchor="middle">
+                                mayor = B
+                            </text>
+
+                            <line x1="35" y1="300" x2="35" y2="330"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="8-c" />
+                            <line x1="35" y1="300" x2="50" y2="300"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="8-c" />
+                            <text x="40" y="295" class="fill-red-600 dark:fill-red-400 text-xs font-bold">
+                                F
+                            </text>
+
+                            <rect x="0" y="330" width="70" height="40" rx="4"
+                                class="paso-diagrama fill-purple-100 dark:fill-purple-900 stroke-purple-600 dark:stroke-purple-400 stroke-2"
+                                data-paso="9-c" />
+                            <text x="35" y="354" class="fill-purple-700 dark:fill-purple-300 text-[10px] font-semibold"
+                                text-anchor="middle">
+                                mayor = C
+                            </text>
+
+                            <line x1="35" y1="390" x2="190" y2="390"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="10" />
+                            <line x1="35" y1="370" x2="35" y2="390"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="10" />
+                            <line x1="190" y1="370" x2="190" y2="390"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="10" />
+                            <line x1="110" y1="410" x2="110" y2="390"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="10" />
+
+                            <line x1="110" y1="410" x2="300" y2="410"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="10" />
+                            <line x1="35" y1="390" x2="190" y2="390"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="10" />
+                            <line x1="180" y1="410" x2="180" y2="430"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="10" />
+
+                            <path d="M120 430 L240 430 L240 470 C210 445 150 495 120 470 Z"
+                                class="paso-diagrama fill-teal-100 dark:fill-teal-900 stroke-teal-600 dark:stroke-teal-400 stroke-2"
+                                data-paso="11" />
+                            <text x="180" y="455" class="fill-teal-700 dark:fill-teal-300 text-xs font-semibold"
+                                text-anchor="middle">
+                                mayor
+                            </text>
+
+                            <line x1="180" y1="470" x2="180" y2="490"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="12" />
+
+                            <ellipse cx="180" cy="510" rx="60" ry="20"
+                                class="paso-diagrama fill-indigo-100 dark:fill-indigo-900 stroke-indigo-600 dark:stroke-indigo-400 stroke-2"
+                                data-paso="13" />
+                            <text x="180" y="516" class="fill-indigo-700 dark:fill-indigo-300 text-sm font-semibold"
+                                text-anchor="middle">
+                                Fin
+                            </text>
+                        </svg>
+                    </div>
+                </div>
+
+                <div
+                    class="bg-edu-paper dark:bg-edu-dark-surface p-8 rounded-xl shadow-edu border border-gray-200/60 dark:border-white/5">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div
+                            class="w-12 h-12 bg-purple-100 dark:bg-purple-900 rounded-xl flex items-center justify-center">
+                            <svg class="w-6 h-6 text-purple-600 dark:text-purple-400" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                        </div>
+                        <h4 class="text-2xl font-bold text-gray-800 dark:text-white">Simulador Interactivo</h4>
+                    </div>
+
+                    <div class="space-y-6">
+                        <div class="grid grid-cols-3 gap-3">
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-2">Número
+                                    A:</label>
+                                <input type="number" id="input-a" value="15"
+                                    class="w-full p-3 rounded-lg border border-gray-300 dark:border-gray-600 dark:bg-gray-900 focus:border-edu-accent focus:ring-2 focus:ring-edu-accent/20 outline-none transition text-lg text-center">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-2">Número
+                                    B:</label>
+                                <input type="number" id="input-b" value="23"
+                                    class="w-full p-3 rounded-lg border border-gray-300 dark:border-gray-600 dark:bg-gray-900 focus:border-edu-accent focus:ring-2 focus:ring-edu-accent/20 outline-none transition text-lg text-center">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-2">Número
+                                    C:</label>
+                                <input type="number" id="input-c" value="8"
+                                    class="w-full p-3 rounded-lg border border-gray-300 dark:border-gray-600 dark:bg-gray-900 focus:border-edu-accent focus:ring-2 focus:ring-edu-accent/20 outline-none transition text-lg text-center">
+                            </div>
+                        </div>
+
+                        <button id="ejecutar-mayor"
+                            class="w-full py-3 px-6 bg-pink-600 text-white font-semibold rounded-lg hover:bg-pink-700 shadow-sm hover:shadow-md transition-all duration-300 flex items-center justify-center gap-2">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                <path
+                                    d="M6.3 2.841A1.5 1.5 0 004 4.11V15.89a1.5 1.5 0 002.3 1.269l9.344-5.89a1.5 1.5 0 000-2.538L6.3 2.84z" />
+                            </svg>
+                            Encontrar el Mayor
+                        </button>
+
+                        <div class="bg-slate-800 text-emerald-300 p-5 rounded-lg font-mono text-sm min-h-[180px] shadow-inner border border-slate-700"
+                            id="salida-mayor">
+                            <p class="text-gray-500">→ Ingrese tres números y presione "Encontrar"</p>
+                        </div>
+
+                        <div
+                            class="bg-orange-50 dark:bg-orange-950 p-4 rounded-xl border border-orange-200 dark:border-orange-800">
+                            <h5 class="font-semibold text-orange-700 dark:text-orange-300 mb-2 flex items-center gap-2">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                </svg>
+                                Información
+                            </h5>
+                            <p class="text-sm text-orange-600 dark:text-orange-400">
+                                Este algoritmo utiliza decisiones anidadas para comparar tres números y
+                                determinar
+                                cuál es el mayor.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="contenido-pestana hidden" id="tabla-multiplicar">
+            <div class="grid lg:grid-cols-2 gap-8">
+                <div
+                    class="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-xl border border-gray-200 dark:border-gray-700">
+                    <div class="mb-6">
+                        <h3 class="text-3xl font-bold text-indigo-600 dark:text-indigo-400 mb-2">Tabla de
+                            Multiplicar</h3>
+                        <p class="text-gray-600 dark:text-gray-400">Estructura iterativa FOR (1 al 10)</p>
+                        <div
+                            class="mt-4 bg-violet-50 dark:bg-violet-950 p-4 rounded-xl border border-violet-200 dark:border-violet-800">
+                            <p class="text-sm font-semibold text-violet-700 dark:text-violet-300 mb-2">
+                                Algoritmo:
+                            </p>
+                            <p class="text-sm font-mono text-violet-900 dark:text-violet-100">Leer numero</p>
+                            <p class="text-sm font-mono text-violet-900 dark:text-violet-100">para i = 1 hasta
+                                10
+                            </p>
+                            <p class="text-sm font-mono text-violet-900 dark:text-violet-100 ml-4">resultado =
+                                numero × i</p>
+                            <p class="text-sm font-mono text-violet-900 dark:text-violet-100 ml-4">Mostrar
+                                resultado
+                            </p>
+                        </div>
+                    </div>
+
+                    <div
+                        class="bg-gradient-to-br from-gray-50 to-gray-100 dark:from-gray-900 dark:to-gray-950 p-6 rounded-xl">
+                        <h4 class="font-semibold text-gray-700 dark:text-gray-300 mb-4 text-center">Diagrama de
+                            Flujo</h4>
+                        <svg viewBox="0 0 320 380" class="w-full max-w-sm mx-auto">
+                            <ellipse cx="160" cy="25" rx="50" ry="18"
+                                class="paso-diagrama fill-indigo-100 dark:fill-indigo-900 stroke-indigo-600 dark:stroke-indigo-400 stroke-2"
+                                data-paso="1" />
+                            <text x="160" y="31" class="fill-indigo-700 dark:fill-indigo-300 text-sm font-semibold"
+                                text-anchor="middle">Inicio</text>
+
+                            <line x1="160" y1="43" x2="160" y2="65"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="2" />
+
+                            <path d="M115 65 L205 65 L215 95 L125 95Z"
+                                class="paso-diagrama fill-blue-100 dark:fill-blue-900 stroke-blue-600 dark:stroke-blue-400 stroke-2"
+                                data-paso="3" />
+                            <text x="160" y="83" class="fill-blue-700 dark:fill-blue-300 text-xs font-semibold"
+                                text-anchor="middle">numero</text>
+
+                            <line x1="160" y1="95" x2="160" y2="125"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="4" />
+
+                            <path d="M80 125 L240 125 L260 145 L240 165 L80 165 L60 145 Z"
+                                class="paso-diagrama fill-cyan-100 dark:fill-cyan-900 stroke-cyan-600 dark:stroke-cyan-400 stroke-2"
+                                data-paso="5" />
+                            <text x="160" y="150" class="fill-cyan-700 dark:fill-cyan-300 text-xs font-semibold"
+                                text-anchor="middle">i = 1; i &lt;= 10; i=i + 1</text>
+
+                            <text x="50" y="138" class="fill-red-600 dark:fill-red-400 text-xs font-bold">F</text>
+
+                            <line x1="160" y1="165" x2="160" y2="195"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="6" />
+                            <text x="165" y="180" class="fill-green-600 dark:fill-green-400 text-xs font-bold">V</text>
+
+                            <rect x="100" y="195" width="120" height="30" rx="2"
+                                class="paso-diagrama fill-purple-100 dark:fill-purple-900 stroke-purple-600 dark:stroke-purple-400 stroke-2"
+                                data-paso="7" />
+                            <text x="160" y="213" class="fill-purple-700 dark:fill-purple-300 text-xs font-semibold"
+                                text-anchor="middle">resultado = num x i</text>
+
+                            <line x1="160" y1="225" x2="160" y2="245"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="8" />
+
+                            <path d="M100 245 L220 245 L220 275 C195 260 145 290 100 275 Z"
+                                class="paso-diagrama fill-teal-100 dark:fill-teal-900 stroke-teal-600 dark:stroke-teal-400 stroke-2"
+                                data-paso="9" />
+                            <text x="160" y="265" class="fill-teal-700 dark:fill-teal-300 text-xs font-semibold"
+                                text-anchor="middle">resultado</text>
+
+                            <line x1="160" y1="275" x2="160" y2="330"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="10" />
+                            <line x1="160" y1="300" x2="40" y2="300"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="10" />
+                            <line x1="40" y1="300" x2="40" y2="145"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="10" />
+                            <line x1="40" y1="145" x2="60" y2="145"
+                                class="paso-diagrama stroke-gray-700 dark:stroke-gray-300 stroke-2" data-paso="10" />
+
+                            <ellipse cx="160" cy="345" rx="50" ry="18"
+                                class="paso-diagrama fill-indigo-100 dark:fill-indigo-900 stroke-indigo-600 dark:stroke-indigo-400 stroke-2"
+                                data-paso="11" />
+                            <text x="160" y="351" class="fill-indigo-700 dark:fill-indigo-300 text-sm font-semibold"
+                                text-anchor="middle">Fin</text>
+                        </svg>
+                    </div>
+                </div>
+
+                <div
+                    class="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-xl border border-gray-200 dark:border-gray-700">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div
+                            class="w-12 h-12 bg-purple-100 dark:bg-purple-900 rounded-xl flex items-center justify-center">
+                            <svg class="w-6 h-6 text-purple-600 dark:text-purple-400" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                        </div>
+                        <h4 class="text-2xl font-bold text-gray-800 dark:text-white">Simulador Interactivo</h4>
+                    </div>
+
+                    <div class="space-y-6">
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-2">
+                                Número para generar tabla (1-20):
+                            </label>
+                            <input type="number" id="input-tabla" value="7" min="1" max="20" step="1"
+                                class="w-full p-3 rounded-xl border-2 border-gray-300 dark:border-gray-600 dark:bg-gray-900 focus:border-indigo-500 dark:focus:border-indigo-400 outline-none transition text-lg">
+                        </div>
+
+                        <button id="ejecutar-tabla"
+                            class="w-full py-3 px-6 bg-gradient-to-r from-indigo-600 to-purple-600 text-white font-semibold rounded-xl hover:shadow-lg transition-all duration-300 flex items-center justify-center gap-2">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                <path
+                                    d="M6.3 2.841A1.5 1.5 0 004 4.11V15.89a1.5 1.5 0 002.3 1.269l9.344-5.89a1.5 1.5 0 000-2.538L6.3 2.84z" />
+                            </svg>
+                            Generar Tabla de Multiplicar
+                        </button>
+
+                        <div class="bg-slate-800 text-emerald-300 p-5 rounded-lg font-mono text-sm min-h-[250px] max-h-[350px] overflow-y-auto shadow-inner border border-slate-700"
+                            id="salida-tabla">
+                            <p class="text-gray-500">→ Ingrese un número y presione "Generar"</p>
+                        </div>
+
+                        <div
+                            class="bg-violet-50 dark:bg-violet-950 p-4 rounded-xl border border-violet-200 dark:border-violet-800">
+                            <h5 class="font-semibold text-violet-700 dark:text-violet-300 mb-2 flex items-center gap-2">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                </svg>
+                                Información
+                            </h5>
+                            <p class="text-sm text-violet-600 dark:text-violet-400">
+                                Este bucle FOR ejecuta exactamente 10 iteraciones, mostrando los resultados de
+                                las
+                                multiplicaciones.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

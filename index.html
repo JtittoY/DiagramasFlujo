@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diagramas de Flujo</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/src/css/custom.css">
+</head>
+
+<body
+    class="bg-edu-bg dark:bg-edu-dark-bg text-edu-primary dark:text-gray-100 font-sans transition-colors duration-300">
+    @@include('./src/sections/navegacion.html')
+    <main id="contenido-principal">
+        @@include('./src/sections/hero.html')
+        @@include('./src/sections/introduccion.html')
+        @@include('./src/sections/simbolos.html')
+        @@include('./src/sections/estructuras.html')
+        @@include('./src/sections/conceptos.html')
+        @@include('./src/sections/ejemplos.html')
+        @@include('./src/sections/quiz.html')
+    </main>
+    @@include('./src/sections/footer.html')
+    <script type="module" src="/src/js/main.js"></script>
+</body>
+
+</html>
